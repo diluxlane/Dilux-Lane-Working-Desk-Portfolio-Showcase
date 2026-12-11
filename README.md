@@ -1,8 +1,8 @@
 # THE WORKING DESK
 
-![The Working Desk live site](3-screenshot.jpg)
-
 A six-page creative-technology portfolio built around a green cutting mat and tactile studio stationery: a homepage, an archive, a biography and three case studies.
+
+This is an independent concept project, not a commercial product.
 
 **Live site:** https://dilux-lane-working-desk-portfolio-zyberlane.vercel.app
 
